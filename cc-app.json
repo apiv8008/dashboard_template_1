@@ -1,0 +1,6 @@
+{
+  "runtime": "node",
+  "buildCommand": "npm install && npm run build",
+  "startCommand": "npx serve dist -s -l 3000 --no-clipboard",
+  "port": 3000
+}
